@@ -1,20 +1,15 @@
 window.addEventListener('load', function () {
   const DISTBARS = 40;
   const thick = 5;
-
   let movx, movy;
-
   let nbBarsX, nbBarsY;
   let maxx, maxy;
   let mnoise1 = MNoise(Math.random());
   let mnoise3 = MNoise('bc');
   let mnoisehue = MNoise('x');
   let mnoiselum = MNoise('y');
-
   let bv;
   let bh;
-
-  // dimensions of canvas
   maxx = window.innerWidth;
   maxy = window.innerHeight;
 
