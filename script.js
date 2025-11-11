@@ -12,13 +12,9 @@ window.addEventListener('load', function () {
   let bh;
   maxx = window.innerWidth;
   maxy = window.innerHeight;
-
-  /* vertical bars */
-
   nbBarsX = Math.ceil(maxx / DISTBARS);
   movx = DISTBARS * 1.5;
   let orgx = (maxx - (nbBarsX - 1) * DISTBARS - thick) / 2;
-
   bv = [];
   for (let kx = 0; kx < nbBarsX; ++kx) {
     let bar = document.createElement('div');
@@ -31,10 +27,7 @@ window.addEventListener('load', function () {
     bs.backgroundColor = '#CDF';
     document.body.appendChild(bar);
     bv.push({ bar: bar, kx: kx, left0: orgx + kx * DISTBARS });
-  } // for kx;
-
-  /* horizontal bars */
-
+  }
   nbBarsY = Math.ceil(maxy / DISTBARS);
   movy = DISTBARS * 1.5;
   let orgy = (maxy - (nbBarsY - 1) * DISTBARS - thick) / 2;
