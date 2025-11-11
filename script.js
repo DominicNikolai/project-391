@@ -43,7 +43,7 @@ window.addEventListener('load', function () {
     bs.backgroundColor = '#FDC';
     document.body.appendChild(bar);
     bh.push({ bar: bar, ky: ky, top0: orgy + ky * DISTBARS });
-  } // for kx;
+  } 
 
   let time = 0;
   window.requestAnimationFrame(animate);
@@ -55,23 +55,20 @@ window.addEventListener('load', function () {
       x = noiseam(time / 30 + bbar.kx / 20);
       bbar.bar.style.left = bbar.left0 + movx * x + 'px';
       bbar.bar.style.backgroundColor = noiseColor(time / 60 + bbar.kx / 20);
-    }); // bv.forEach
+    });
     bh.forEach((bbar, k) => {
       x = noiseam(time / 32 + bbar.ky / 20);
       bbar.bar.style.top = bbar.top0 + movy * x + 'px';
       bbar.bar.style.backgroundColor = noiseColor(time / 62 + bbar.ky / 20);
-    }); // bv.forEach
+    });
 
     time++;
-  } // animate()
+  }
 
-  //-----------------------------------------------------------------------------
   function noiseam(x) {
-    /* noise in a -0.5 … +0.5 range */
     return (mnoise1(x) + mnoise3(3 * x) / 3) * 0.75 - 0.5;
   } // noiseam
 
-  //-----------------------------------------------------------------------------
   function noiseColor(x) {
     /* returns color with hue in range noise in a -0.5 … +0.5 range */
     return `hsl(${160 + 80 * mnoisehue(x)},100%, ${40 + 40 * mnoiselum(x)}%)`;
